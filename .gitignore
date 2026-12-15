@@ -1,1 +1,25 @@
 *.[mM][pP]4
+/.vscode/
+
+# Extensionless exercise binaries (keep sources and directories)
+/Day[0-9]*/ex[0-9]*
+/Day[0-9]*/test[0-9]*
+!/Day[0-9]*/ex[0-9]*.*
+!/Day[0-9]*/test[0-9]*.*
+!/Day[0-9]*/ex[0-9]*/
+!/Day[0-9]*/test[0-9]*/
+
+# macOS and C/C++ build artifacts
+.DS_Store
+*.dSYM/
+*.o
+*.d
+*.a
+*.dylib
+*.so
+*.pch
+*.pcm
+*.out
+*.exe
+build/
+DerivedData/
