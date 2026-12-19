@@ -1,0 +1,5 @@
+kernel,count,total_us,avg_us,median_us,min_us,max_us
+softmax_kernel,63,330.72,5.25,5.38,3.01,9.25
+softmax_warp_forward,42,275.17,6.55,6.75,3.36,11.84
+cunn_SoftMaxForwardReg,21,173.06,8.24,8.19,8.16,8.77
+distribution_elementwise_grid_stride_kernel,3,24.83,8.28,8.86,3.04,12.93

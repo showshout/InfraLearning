@@ -1,0 +1,3 @@
+impl,median_ms,min_ms,mean_ms,std_ms,bw_3x_GBps,bw_2x_GBps,pct_peak_3x
+triton_day8,0.0108,0.0102,0.0109,0.0009,1142.9,761.9,56.0
+torch_softmax,0.0133,0.0123,0.0129,0.0007,923.1,615.4,45.3
